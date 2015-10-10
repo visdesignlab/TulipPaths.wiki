@@ -8,6 +8,7 @@
 Open the python interpreter that was installed to C:\Python27\python and type 'import tulip'. You should see this error: 'ImportError: No module named tulip'
 
 **Next, tell python where to find tulip**
+
 We'll do this using environment variables. [Here's](https://kb.wisc.edu/cae/page.php?id=24500) an example of how to set an environment variable. Follow the steps in that tutorial to change two environment variables:
 * First, create a variable named PYTHONPATH with a value equal to 'C:\Program Files\Tulip-4.7.0\bin\python' but without the quotes.
 * Next, if you have a variable called PATH, edit that variables value and add this to the end of it:
