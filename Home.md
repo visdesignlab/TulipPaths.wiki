@@ -16,3 +16,11 @@ We'll do this using environment variables. [Here's](https://kb.wisc.edu/cae/page
 * If you don't have a variable called PATH then create it and give it the value 'C:\Program Files\Tulip-4.7.0\bin'
 * After setting your environment variables -- now exit the python interpreter. Relaunch the python interpreter. You should be able to run the command 'import tulip' without any errors. 
 
+
+** Run the project in pycharm **
+* Clone this project into a folder called TulipPaths
+* Run pycharm
+* Click file->open project and select TulipPaths
+* Right click on the file 'demos/simply.py' and select 'Run' 
+* This should launch a tulip gui window.
+
