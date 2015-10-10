@@ -17,7 +17,7 @@ We'll do this using environment variables. [Here's](https://kb.wisc.edu/cae/page
 * After setting your environment variables -- now exit the python interpreter. Relaunch the python interpreter. You should be able to run the command 'import tulip' without any errors. 
 
 
-** Run the project in pycharm **
+**Run the project in pycharm**
 * Clone this project into a folder called TulipPaths
 * Run pycharm
 * Click file->open project and select TulipPaths
