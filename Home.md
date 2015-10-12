@@ -5,7 +5,7 @@
 * [tulip 4.7.0 (64 bit)](http://sourceforge.net/projects/auber/files/tulip/tulip-4.7.0/)
 * [pycharm professional edition](https://www.jetbrains.com/pycharm/)
 
-Open the python interpreter that was installed to C:\Python27\python and type 'import tulip'. You should see this error: 'ImportError: No module named tulip'
+Do this before moving onto the next step: open the python interpreter that was installed to C:\Python27\python and type 'import tulip'. You should see this error: 'ImportError: No module named tulip'
 
 **Next, tell python where to find tulip**
 
