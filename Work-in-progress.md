@@ -17,4 +17,4 @@ The general form of this problem is: find all types of paths from cells of label
 
 **Potential issues**
 
-1. How will we handle overlapping paths? e.g., (\<node 0\>, <edge 1>, <node 1>) and (<node 0>, <edge 2>, <node 2>, <edge 4>, <node 0>, <edge 1>, <node 1>)
+1. How will we handle overlapping paths? e.g., (\<node 0\>, \<edge 1\>, \<node 1\>) and (\<node 0\>, \<edge 2\>, \<node 2\>, \<edge 4\>, \<node 0\>, \<edge 1\>, \<node 1\>)
