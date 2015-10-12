@@ -6,7 +6,6 @@ We'll start by trying to reproduce the results from MarcLab's Aii paper: find al
 
 The general form of this problem is: find all types of paths from cells of label X to cells of label Y.
 
-
 **Individual steps of that problem**
 
 1. We can already find paths between two cell ids (see intermediatePaths.py)
