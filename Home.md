@@ -19,7 +19,7 @@ Next, if you have a variable called PATH, edit that variables value and add this
 ';C:\Program Files\Tulip-4.8.0\bin' Note that the PATH is a list of folders, so you need the ; between entries (and again remove the quotes).
 
 
-If you don't have a variable called PATH then create it and give it the value 'C:\Program Files\Tulip-4.7.0\bin'
+If you don't have a variable called PATH then create it and give it the value 'C:\Program Files\Tulip-4.8.0\bin'
 
 
 After setting your environment variables -- now exit the python interpreter. Relaunch the python interpreter. You should be able to run the command 'import tulip' without any errors. 
