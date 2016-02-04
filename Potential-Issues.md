@@ -1,2 +1,0 @@
-1. How will we handle overlapping paths? e.g., (\<node 0\>, \<edge 1\>, \<node 1\>) and (\<node 0\>, \<edge 2\>, \<node 2\>, \<edge 4\>, \<node 0\>, \<edge 1\>, \<node 1\>)
-1. Syntax of tulippaths/utils.py is annoying. Should we have it all in one object?
