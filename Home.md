@@ -9,6 +9,9 @@ Do this before moving onto the next step: open the python interpreter that was i
 
 **Next, tell python where to find tulip**
 
+The following directions are for setting up environment variables on windows. For other OSes, configure the environment variables as it says to do [here](http://tulip.labri.fr/Documentation/current/tulip-python/html/gettingstarted.html#using-the-bindings-from-the-python-interpreter).
+
+
 We'll do this using environment variables. [Here's](https://kb.wisc.edu/cae/page.php?id=24500) an example of how to set an environment variable. Follow the steps in that tutorial to change two environment variables:
 
 
